@@ -48171,7 +48171,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": [
           "global",
           "!swe",
@@ -48233,7 +48233,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "water-name-ocean",
         "trailmap:country": "all"
       },
@@ -54440,7 +54440,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "poi_mml-medium",
         "trailmap:country": "fin"
       },
@@ -54797,7 +54797,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "poi_mml-medium-hc",
         "trailmap:country": "fin"
       },
@@ -55137,7 +55137,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "dnk"
       },
       "source": "dnk_topo",
@@ -55241,7 +55241,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "dnk"
       },
       "source": "dnk_topo",
@@ -55329,7 +55329,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -55517,7 +55517,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -55703,7 +55703,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -55967,7 +55967,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -56208,7 +56208,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -56536,7 +56536,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -56882,7 +56882,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "poi_mml-large",
         "trailmap:country": "fin"
       },
@@ -57191,7 +57191,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "poi_mml-large-hc",
         "trailmap:country": "fin"
       },
@@ -57511,7 +57511,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -57679,7 +57679,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -57841,7 +57841,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -57948,7 +57948,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -58044,7 +58044,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -58179,7 +58179,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -58540,7 +58540,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": [
           "global",
           "!swe",
@@ -58673,7 +58673,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": [
           "global",
           "!swe",
@@ -58791,7 +58791,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": [
           "global",
           "!swe",
@@ -58877,7 +58877,7 @@
         "trailmap:mtb_winter": false,
         "trailmap:gravel": false,
         "trailmap:mapper": false,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": [
           "global",
           "!swe",
@@ -59092,7 +59092,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": [
           "global",
           "!swe",
@@ -59148,7 +59148,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "fin"
       },
       "source": "mml_topo",
@@ -59442,7 +59442,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -59568,7 +59568,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -59647,7 +59647,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -59963,7 +59963,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "place-town",
         "trailmap:country": [
           "global",
@@ -60024,7 +60024,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "place-town",
         "trailmap:country": "fin"
       },
@@ -60324,7 +60324,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -60449,7 +60449,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -60531,7 +60531,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -60642,7 +60642,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "place-city",
         "trailmap:country": [
           "global",
@@ -60727,7 +60727,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "fin"
       },
       "source": "mml_topo",
@@ -61049,7 +61049,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "nor"
       },
       "source": "nor_topo",
@@ -61192,7 +61192,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "est"
       },
       "source": "est_topo",
@@ -61298,7 +61298,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:country": "swe"
       },
       "source": "swe_topo",
@@ -61433,7 +61433,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "place-city-capital",
         "trailmap:country": "all"
       },
@@ -62073,7 +62073,7 @@
         "trailmap:mtb_winter": true,
         "trailmap:gravel": true,
         "trailmap:mapper": true,
-        "trailmap:ways_only": false,
+        "trailmap:ways_only": true,
         "trailmap:id_legacy": "poi-mountain_peak",
         "trailmap:country": "all"
       },
